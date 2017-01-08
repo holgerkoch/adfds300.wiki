@@ -12,29 +12,7 @@ Goal of the project is, to create a cheap, but functional alternate display for 
 
 All of this should be realized with low power consumption and low cost. Targeted is for less than 100€.
 
-Hardware:
 
-    SIM808 Modul GSM GPRS GPS Entwicklungsboard IPX SMA mit GPS antenne https://de.aliexpress.com/item/SIM908-Module-GSM-GPRS-GPS-Development-Board-IPX-SMA-with-GPS-Antenna-for-Raspberry-Pi/32267381754.html 16€
-    ESP I2E WeMos D1 WiFi uno basierend ESP8266 https://de.aliexpress.com/item/Free-Shipping-1pcs-Smart-Electronics-ESP-12E-WeMos-D1-WiFi-uno-based-ESP8266-shield-for-arduino/32533099213.html 4€
-    Waveshare 4.3inch e-Paper 800x600 Resolution https://www.amazon.de/dp/B00VV5IMN0/ref=cm_sw_em_r_mt_dp_31FBybD1SSTB0 52€
-
-Software:
-
-    for tracking the position http://jpmens.net/2016/04/16/a-tiny-esp8266-based-gps-tracker/ https://github.com/jpmens/pico
-
-To reach the low power consumption goal, there are two operation states.
-
-    the engine of the camper goes on
-    activate the GPS / GSM modul
-    send the actual position per mqtt and owntracks.org to a owntracks server.
-
-    once the minute, the informationen on the epaper will be refreshed
-
-    the engine of the camper goes off
-    get the weather information for the actual position (http://api.openweathermap.org/data/2.5/forecast/daily?lat=50.984768&lon=11.02988&units=metric&&lang=de&cnt=3&APPID=...)
-    mark the actual position on the map
-    deactivate the GPS / GSM modul
-    once the minute, the informationen on the epaper will be refreshed. After this, the wemos and the epaper enter a sleep state.
 
 Thoughts on data consumption:
 
