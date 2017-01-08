@@ -7,7 +7,7 @@ activate the GPS / GSM modul
 send the actual position per mqtt and owntracks.org to a owntracks server.
 once the minute, the informationen on the epaper will be refreshed
 
-the engine of the camper goes off
+2. the engine of the camper goes off
 get the weather information for the actual position
 mark the actual position on the map
 deactivate the GPS / GSM modul
